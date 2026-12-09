@@ -1,5 +1,4 @@
 # Ex. No: 11 – Packet Tracer: Verify IPv4 and IPv6 Addressing
-# Date: ___________
 ________________________________________<br>
 # Objective
 To configure, verify, and test dual-stack (IPv4 and IPv6) addressing on a Cisco Packet Tracer network topology.<br>
@@ -15,7 +14,8 @@ ________________________________________<br>
 • Copper straight-through and Serial DCE/DTE cables<br>
 ________________________________________<br>
 # Network Topology Diagram
-(Insert your Packet Tracer screenshot showing R1–R2–R3 in series and PCs connected to edge routers.)<br>
+<img width="1117" height="460" alt="image" src="https://github.com/user-attachments/assets/4fccd05d-7009-4053-a6a8-bc69440f9762" />
+
 ________________________________________<br>
 # Addressing Table
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -63,13 +63,20 @@ Trace path (IPv4/IPv6)	tracert <IP><br>
 ________________________________________<br>
 # Verification & Testing
 • Successful ping replies indicate proper dual-stack connectivity.<br>
+<img width="953" height="999" alt="image" src="https://github.com/user-attachments/assets/3e1806ef-acce-4bfd-bdb1-c61a89651bec" />
+
 • Trace route confirms correct path through routers R1–R2–R3.<br>
-________________________________________
+_____________________________________
 # Output (Attach Screenshots)
 • ipconfig /all and ipv6config /all output for both PCs.<br>
+<img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/ae0e17e0-38c3-4d9d-85f4-7beafd172d38" />
+
 • Ping results for IPv4 and IPv6.<br>
+<img width="1915" height="1078" alt="image" src="https://github.com/user-attachments/assets/49f5ca5f-7884-42e3-bc1b-1cfbfa5892ec" />
+
 • Traceroute results showing intermediate hops.<br>
-________________________________________
+<img width="1152" height="448" alt="image" src="https://github.com/user-attachments/assets/0d740870-a42b-40bf-bbef-0198637cab4f" />
+
+_____________________________________
 # Result
 The dual-stack IPv4 and IPv6 addressing scheme was successfully verified. Both addressing types achieved full connectivity between PC1 and PC2 through multiple routers, confirming correct configuration and routing.
-
